@@ -194,3 +194,8 @@ See `MIGRATION_MANIFEST.json` for the complete 167-record file-level inventory. 
 - `widefield-saviynt-integration-setup` → `skills/splunk-enterprise-security/widefield-saviynt-integration-setup`; source `skills/widefield-saviynt-integration-setup`; source SKILL.md SHA-256 `b791824179d99791f2b9989356e1ab206d500beded53c124fe97884c5af5ff57`; status: adapted-copy.
 - `widefield-security-setup` → `skills/splunk-enterprise-security/widefield-security-setup`; source `skills/widefield-security-setup`; source SKILL.md SHA-256 `cad0377a970b6db314f58b18810ae99fde7462e97fd4c75fd20b652f3ac8c04d`; status: adapted-copy.
 - `widefield-splunk-siem-setup` → `skills/splunk-enterprise-security/widefield-splunk-siem-setup`; source `skills/widefield-splunk-siem-setup`; source SKILL.md SHA-256 `2182ef52d6d264dd9b831158eb8de293217296d0e93fdcb223245cf72a7020fa`; status: adapted-copy.
+
+## Original ACI endpoint triage draft
+
+- `cisco-aci-endpoint-triage`: original Apache-2.0 guidance and synthetic examples, using the [Cisco skill template](https://github.com/CiscoDevNet/skills/blob/159e1f6abe0d6d7f5c1503ad7659e639b44954e5/template/skill-template/SKILL.md) (Apache-2.0) for structure. Cisco product documentation is linked in the skill, not copied.
+- The [CiscoDevNet ACI community MCP](https://github.com/CiscoDevNet/mcp_server_cisco_aci_community/tree/cf9f9fc80addcac9d2a46d0657642cba02247cd0) (Apache-2.0) is a mapping reference only for tool names and APIC classes. No server code is redistributed.
